@@ -31,3 +31,13 @@ The yellow line is the input to the reset pin.
 R1 was 15k during this test causing a reset-pulse of somewhat 2 ms causing the ESP8266 to escape Deep Sleep...
 
 **Note:** D3 and D4 (that is: GPIO0 and GPIO2) can not be used in this setup as they are required to be "HIGH" during boot.
+
+**Result:**
+Using the components "as is" I get a sleep current of just below 1 mA.
+
+Using a 1200mAh LiPo battery this will provide a standby of around 50 days. Will have to make some "real life" tests to determine a more accurate "life-span" before charging is required.
+
+Anyway, since the voltage is reported on the MQTT-channel, I can generate a warning for recharging using either Node-RED or Home Assistant.
+
+## # What next ?
+Set up an automation in Home Assistant to perform soething when a button is pressed...
