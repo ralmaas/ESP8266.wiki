@@ -32,6 +32,15 @@ R1 was 15k during this test causing a reset-pulse of some 2 ms causing the ESP82
 
 **Note:** D3 and D4 (that is: GPIO0 and GPIO2) can not be used in this setup as they are required to be "HIGH" during boot.
 
+## MQTT
+A small code sample is included to show a possible usage.
+
+This is a sample of the output from the MQTT-server:
+ *	TEST/sleeper/status Starting
+ *	TEST/sleeper/buttonA 0
+ *	TEST/sleeper/buttonB 1
+ *	TEST/sleeper/voltage  4.01
+
 **Result:**
 Using the components "as is" I get a sleep current of just below 1 mA.
 
