@@ -16,9 +16,18 @@ The main circuit:
 
 Quick explanation:
 
-Normal open push-buttons will generate a 3V3 level through the diode toward the C1 capasitor when pushed.
-This pulse will then trigger the MOSFET and give a short reset-pulse to the Wemos D1
+Normal open push-buttons will generate a 3V3 level through the diode toward the C1 capacitor when pushed.
+This pulse will then trigger the MOSFET and give a short reset-pulse to the Wemos D1.
+The capacitor will ensure that the processor just receives a short reset pulse when a button is pressed.
+
+The schematics show a small template for expanding to more switches using just an additional switch/diode and resistor per extension.
+
+A warning: 
+ 
 
 Here is a screenshot from the scope:
 ![rigol](https://github.com/ralmaas/ESP8266/blob/master/pictures/23092019_DeepSleepDrain_txt.jpg)
-The yellow line is the input to the reset pi.
+The yellow line is the input to the reset pin.
+R1 was 15k during this test causing a reset-pulse of somewhat 2 ms causing the ESP8266 to escape Deep Sleep...
+
+
