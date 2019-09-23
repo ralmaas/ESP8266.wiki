@@ -28,7 +28,7 @@ The schematics show a small template for expanding to more switches using just a
 Here is a screenshot from the scope:
 ![rigol](https://github.com/ralmaas/ESP8266/blob/master/pictures/23092019_DeepSleepDrain_txt.jpg)
 The yellow line is the input to the reset pin.
-R1 was 15k during this test causing a reset-pulse of some 2 ms causing the ESP8266 to _escape _Deep Sleep...
+R1 was 15k during this test causing a reset-pulse of some 2 ms causing the ESP8266 to _escape_ Deep Sleep...
 
 **Note:** D3 and D4 (that is: GPIO0 and GPIO2) can not be used in this setup as they are required to be "HIGH" during boot.
 
