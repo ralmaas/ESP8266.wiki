@@ -19,7 +19,7 @@ The Wemos parts are the standard _D1 Mini_ based on ESP8266 and the _battery bac
 
 **Quick explanation:**
 
-Normal open push-buttons will generate a 3V3 level through the diode toward the C1 capacitor when pushed.
+"Normal Open" push-buttons will generate a 3V3 level through the diode toward the C1 capacitor when pushed.
 This pulse will then trigger the MOSFET and give a short reset-pulse to the Wemos D1.
 The capacitor will ensure that the processor just receives a short reset pulse when a button is pressed.
 
