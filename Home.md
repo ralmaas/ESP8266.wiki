@@ -1,29 +1,29 @@
 # Project: Deep Sleep and push buttons
-Stand alone ESP8266 - only running on battery
+This project is aiming at having a stand-alone unit without physical external connection (for instance USB-charger).
+It will have a front-panel with push-buttons that when pushed will be using MQTT to transmit the button status (and unit voltage) before going back to Deep Sleep.
 
 This may be a solution for a small light switch panel or a open/close detector....
 
-My current setup consist of three units:
+My current setup consist of four units:
 
 * Wemos D1 Mini
 * Wemos D1 battery backup
 * Switch-panel
-The Wemos parts are the standard D1 Mini based on ESP8266 and the battery backup with the USB- and PH-2 connector.
+* LiPo battery
 
-The main circuit:
+The Wemos parts are the standard _D1 Mini_ based on ESP8266 and the _battery backup_ with the USB- and PH-2 connector.
+
+**The main circuit:**
 
 ![Schematics in picture folder](https://github.com/ralmaas/ESP8266/blob/master/pictures/schematics.png)
 
-Quick explanation:
+**Quick explanation:**
 
 Normal open push-buttons will generate a 3V3 level through the diode toward the C1 capacitor when pushed.
 This pulse will then trigger the MOSFET and give a short reset-pulse to the Wemos D1.
 The capacitor will ensure that the processor just receives a short reset pulse when a button is pressed.
 
 The schematics show a small template for expanding to more switches using just an additional switch/diode and resistor per extension.
-
-A warning: 
- 
 
 Here is a screenshot from the scope:
 ![rigol](https://github.com/ralmaas/ESP8266/blob/master/pictures/23092019_DeepSleepDrain_txt.jpg)
