@@ -30,4 +30,4 @@ Here is a screenshot from the scope:
 The yellow line is the input to the reset pin.
 R1 was 15k during this test causing a reset-pulse of somewhat 2 ms causing the ESP8266 to escape Deep Sleep...
 
-
+**Note:** D3 and D4 (that is: GPIO0 and GPIO2) can not be used in this setup as they are required to be "HIGH" during boot.
