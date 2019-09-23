@@ -60,3 +60,5 @@ will force the module to wake up once every hour to report the sensor status.
 
 ## Circuit Board
 Design a small PCB where the two Wemos units are mounted on the back side and the push buttons on the front. Could also contain a battery holder for an 18650 battery of some 4000 mAh...
+
+![PCB](https://github.com/ralmaas/ESP8266/blob/master/pictures/pcb-design.png)
