@@ -39,5 +39,5 @@ Using a 1200mAh LiPo battery this will provide a standby of around 50 days. Will
 
 Anyway, since the voltage is reported on the MQTT-channel, I can generate a warning for recharging using either Node-RED or Home Assistant.
 
-## # What next ?
+# What next ?
 Set up an automation in Home Assistant to perform soething when a button is pressed...
