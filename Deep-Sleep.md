@@ -1,2 +1,2 @@
-See "Main Page"
+See "Home" Page
 
