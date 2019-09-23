@@ -18,4 +18,7 @@ Quick explanation:
 
 Normal open push-buttons will generate a 3V3 level through the diode toward the C1 capasitor when pushed.
 This pulse will then trigger the MOSFET and give a short reset-pulse to the Wemos D1
- 
+
+Here is a screenshot from the scope:
+![rigol](https://github.com/ralmaas/ESP8266/blob/master/pictures/23092019_DeepSleepDrain_txt.jpg)
+The yellow line is the input to the reset pi.
