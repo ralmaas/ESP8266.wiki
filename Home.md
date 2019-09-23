@@ -16,7 +16,7 @@ The Wemos parts are the standard _D1 Mini_ based on ESP8266 and the _battery bac
 **The main circuit:**
 
 ![Schematics in picture folder](https://github.com/ralmaas/ESP8266/blob/master/pictures/schematics.png)
-
+Note: The USB-connector on the left hand side is used to "illustrate" the Wemos D1 LiPo module (did not have a KiCad module..)
 **Quick explanation:**
 
 "Normal Open" push-buttons will generate a 3V3 level through the diode toward the C1 capacitor when pushed.
