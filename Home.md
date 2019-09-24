@@ -49,6 +49,10 @@ Using a 1200mAh LiPo battery this will provide a standby of around 50 days. Will
 
 Anyway, since the voltage is reported on the MQTT-channel, I can generate a warning for recharging using either Node-RED or Home Assistant.
 
+The main problem with the relative high sleep current is caused by the boost converter on the LiPo module boosting the voltage to 5V. This is then regulated down to 3V3 on the processor board.
+
+An improved solution could be to make a LiPo-module providing 3V3 to the processor board. This could be achieved designing a board using for instance the ISL85403 buck/boost chip ? 
+
 # What next ?
 Set up an automation in Home Assistant to perform "something" when a button is pressed...
 
